@@ -18,3 +18,13 @@ RUN wget -q -O /tmp/chromedriver.zip https://storage.googleapis.com/chrome-for-t
     && unzip /tmp/chromedriver.zip -d /opt \
     && rm /tmp/chromedriver.zip \
     && ln -s /opt/chromedriver-linux64/chromedriver /usr/bin/chromedriver
+
+# Tesseract OCR
+RUN apt-get update -qqy \
+    && apt-get -qqy install --no-install-recommends \
+        tesseract-ocr \
+        tesseract-ocr-eng \
+        libtesseract-dev \
+    && rm -rf /var/lib/apt/lists/* /var/cache/apt/*
+
+ENV TESSDATA_PREFIX=/usr/share/tesseract-ocr/5/tessdata

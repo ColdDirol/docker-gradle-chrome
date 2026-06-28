@@ -1,4 +1,4 @@
-# docker-gradle-chrome
+# [colddirol/gradle-tesseract](https://github.com/ColdDirol/docker-gradle-chrome)
 
 Docker image for Java automated UI tests and document processing.
 
@@ -173,4 +173,4 @@ ENV TESSDATA_PREFIX=/usr/share/tesseract-ocr/5/tessdata
 
 ## License
 
-[MIT](LICENSE)
+[Apache License 2.0](LICENSE)

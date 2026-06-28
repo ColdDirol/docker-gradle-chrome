@@ -1,4 +1,4 @@
-# [colddirol/gradle-tesseract](https://github.com/ColdDirol/docker-gradle-chrome)
+# [colddirol/gradle-tesseract](https://hub.docker.com/r/colddirol/gradle-chrome)
 
 Docker image for Java automated UI tests and document processing.
 
